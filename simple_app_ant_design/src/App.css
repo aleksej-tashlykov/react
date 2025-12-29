@@ -1,0 +1,29 @@
+#root {
+	max-width: 1280px;
+	margin: 0 auto;
+	padding: 2rem;
+	text-align: center;
+}
+
+.app {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	padding: 20px;
+	background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+}
+
+.card {
+	width: 100%;
+	max-width: 500px;
+	border-radius: 10px;
+	box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.checkbox {
+	display: flex;
+	flex-direction: column;
+	gap: '10px';
+}
